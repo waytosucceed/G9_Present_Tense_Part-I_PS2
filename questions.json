@@ -1,0 +1,35 @@
+{
+  "heading": "G9NL_Present Tense Part 1(Writing)",
+  "topics": [
+    {
+      "heading": "Present Tense Part 1",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "Create a sentence using the word “Alacritously”, which means - With cheerful readiness, eagerness, or promptness.",
+          "text_area": "",
+          "answer": ["She accepted the invitation alacritously, eager to join the discussion without hesitation."]
+        },
+        
+        {
+          "questionNo": 2,
+          "question": "Create a sentence using the word “Surmises”, which means - Guesses or conjectures based on limited evidence; conclusions drawn without full proof.",
+          "text_area": "",
+          "answer": ["The professor surmises that the decline in attendance is due to the new schedule, though no survey has confirmed it yet."]
+        },
+        {
+          "questionNo": 3,
+          "question": "Create a sentence using the word “Incensed”, which means - Extremely angry; enraged or infuriated.",
+          "text_area": "",
+          "answer": ["He was incensed when he discovered that his colleague had taken credit for his work."]
+        },
+        {
+          "questionNo": 4,
+          "question": "<b>Imagine, right now, you ARE on a bus, going through the countryside. <br>Write a passage/paragraph to</b>:<ol><li>Describe what you see around you. </li><li>What are you experiencing?</li> </ol><b>Use the following tenses in your writing</b>:<ul><li>Simple present tense</li><li>Present continuous tense</li></ul>(Words 150-200)",
+          "text_area": "",
+          "answer": [""]
+        }
+      ]
+    }
+  ]
+}
